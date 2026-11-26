@@ -6,6 +6,10 @@ A sleek, responsive electric car showroom website
 
 Elecar is a dark-themed, fully responsive landing page for an electric car showroom. It's a practice mini project focused on modern layout techniques, smooth animations and small interactive components, all written with plain HTML, CSS and vanilla JavaScript.
 
+## 📸 Preview
+
+![Elecar Preview](./assets/img/preview.png)
+
 ✨ Features
 	Feature	Description
 📱	Fully responsive	Looks great on mobile, tablet and desktop
