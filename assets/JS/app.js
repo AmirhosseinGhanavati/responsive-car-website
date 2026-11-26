@@ -3,21 +3,21 @@ const navMenu = document.getElementById("nav-menu");
 const navToggle = document.getElementById("nav-toggle");
 const navClose = document.getElementById("nav-close");
 
-/* باز کردن منو */
+
 if (navToggle) {
   navToggle.addEventListener("click", () => {
     navMenu.classList.add("show-menu");
   });
 }
 
-/* بستن منو */
+
 if (navClose) {
   navClose.addEventListener("click", () => {
     navMenu.classList.remove("show-menu");
   });
 }
 
-/* بستن منو با کلیک روی لینک‌ها */
+
 const navLink = document.querySelectorAll(".nav-link");
 
 function linkAction() {

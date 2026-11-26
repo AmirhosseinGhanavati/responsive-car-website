@@ -462,6 +462,8 @@ img {
 
 .popular--img {
   width: 160px;
+  height: 110px;
+  object-fit: contain;
   margin: .75rem 0 1.25rem 1.5rem;
   transition: .3s;
 }
