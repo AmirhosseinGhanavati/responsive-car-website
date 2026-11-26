@@ -8,7 +8,7 @@ Elecar is a dark-themed, fully responsive landing page for an electric car showr
 
 ## 📸 Preview
 
-![Elecar Preview](./assets/img/preview.png)
+![Elecar Preview](./preview.png)
 
 ✨ Features
 	Feature	Description
